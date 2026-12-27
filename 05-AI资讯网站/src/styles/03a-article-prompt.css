@@ -1,0 +1,390 @@
+/* ==========================================================================
+   03a-article-prompt.css — Article Shell, YouTube Funnel & Prompt Copy Card
+   All colors strictly consume var(--...) from src/tokens.css
+   ========================================================================== */
+
+.article-shell {
+  padding: 26px 0 56px;
+}
+
+.article-layout {
+  display: grid;
+  grid-template-columns: minmax(0, var(--reading-max)) 280px;
+  gap: 36px;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.article-main {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  margin-bottom: 14px;
+}
+
+.breadcrumb a {
+  color: var(--ink-muted);
+}
+
+.breadcrumb a:hover {
+  color: var(--brand);
+}
+
+.article-header {
+  margin-bottom: 22px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.article-meta-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.meta-text {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+}
+
+.article-h1 {
+  margin: 0 0 12px;
+  font-size: clamp(1.48rem, 2.8vw, 2.08rem);
+  line-height: 1.32;
+  font-weight: 850;
+  color: var(--ink-strong);
+  letter-spacing: -0.015em;
+}
+
+.article-lead-box {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--brand);
+  border-radius: var(--radius-sm);
+  padding: 13px 16px;
+  font-size: 0.9rem;
+  color: var(--ink-body);
+  line-height: 1.68;
+}
+
+.article-lead-box p {
+  margin: 0;
+}
+
+.article-lead-box p + p {
+  margin-top: 6px;
+}
+
+/* Companion YouTube Video & Bidirectional Funnel Card */
+.yt-companion-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  margin-bottom: 26px;
+  box-shadow: var(--shadow-sm);
+}
+
+.yt-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.yt-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--yt-red);
+  background: color-mix(in srgb, var(--yt-red) 10%, var(--bg-elevated));
+  border: 1px solid color-mix(in srgb, var(--yt-red) 25%, transparent);
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+}
+
+.yt-duration {
+  font-size: 0.78rem;
+  font-family: var(--font-mono);
+  color: var(--ink-muted);
+}
+
+.yt-card-title {
+  margin: 0 0 8px;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--ink-strong);
+  line-height: 1.4;
+}
+
+.yt-card-desc {
+  margin: 0 0 12px;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  line-height: 1.6;
+}
+
+.yt-embed-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: var(--surface-media);
+  margin-bottom: 14px;
+}
+
+.yt-embed-frame iframe,
+.yt-embed-frame .yt-cover-img {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  object-fit: cover;
+}
+
+.yt-chapters {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.yt-chapter-item {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle);
+  font-size: 0.81rem;
+  color: var(--ink-body);
+  line-height: 1.45;
+}
+
+.yt-time {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--brand);
+  font-size: 0.76rem;
+  flex-shrink: 0;
+}
+
+.yt-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn-yt-sub {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: var(--radius-sm);
+  background: var(--yt-red);
+  color: var(--ink-on-accent);
+  font-size: 0.87rem;
+  font-weight: 700;
+}
+
+.btn-yt-sub-full {
+  width: 100%;
+}
+
+.btn-yt-sub:hover {
+  background: var(--yt-red-hover);
+  color: var(--ink-on-accent);
+}
+
+.btn-jump-prompts {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-prompt-header);
+  color: var(--emerald);
+  border: 1px solid var(--emerald-border);
+  font-size: 0.87rem;
+  font-weight: 800;
+}
+
+.btn-jump-prompts:hover {
+  background: var(--emerald);
+  color: var(--ink-on-accent);
+}
+
+/* Signature High-Conversion Component: One-Click Copy Prompt Card */
+.prompt-card {
+  margin: 22px 0;
+  border: 2px solid var(--emerald-border);
+  border-radius: var(--radius-md);
+  background: var(--bg-prompt);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  scroll-margin-top: 124px;
+}
+
+.prompt-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  background: var(--bg-prompt-header);
+  border-bottom: 1px solid var(--emerald-border);
+}
+
+.prompt-card-info {
+  min-width: 0;
+}
+
+.prompt-card-eyebrow {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  color: var(--emerald);
+  letter-spacing: 0.02em;
+}
+
+.prompt-card-title {
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 800;
+  color: var(--ink-strong);
+  line-height: 1.35;
+  margin-top: 2px;
+}
+
+.copy-prompt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: none;
+  background: var(--emerald);
+  color: var(--ink-on-accent);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 800;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: var(--shadow-emerald);
+  transition: background 0.15s ease, transform 0.08s ease;
+  touch-action: manipulation;
+}
+
+.copy-prompt-btn-sm {
+  min-height: 40px;
+  padding: 6px 14px;
+  font-size: 0.84rem;
+}
+
+.copy-prompt-btn-xs {
+  min-height: 32px;
+  padding: 4px 10px;
+  font-size: 0.78rem;
+}
+
+.copy-prompt-btn:hover {
+  background: var(--emerald-hover);
+}
+
+.copy-prompt-btn:active {
+  transform: scale(0.98);
+}
+
+.copy-prompt-btn.copied {
+  background: var(--emerald-copied);
+}
+
+.prompt-pre {
+  margin: 0;
+  padding: 16px;
+  overflow-x: hidden;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  line-height: 1.72;
+  color: var(--ink-strong);
+  background: var(--bg-prompt);
+}
+
+.prompt-slot {
+  background: var(--slot-bg);
+  color: var(--slot-ink);
+  padding: 1px 4px;
+  border-radius: 4px;
+  font-weight: 700;
+}
+
+.prompt-card-foot {
+  padding: 8px 16px;
+  border-top: 1px dashed var(--emerald-border);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.prompt-card-foot-link {
+  font-weight: 700;
+}
+
+.code-block-wrap {
+  margin: 18px 0;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-elevated);
+  overflow: hidden;
+}
+
+.code-block-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+  background: var(--bg-subtle);
+  border-bottom: 1px solid var(--border);
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.code-pre {
+  margin: 0;
+  padding: 14px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  line-height: 1.65;
+  color: var(--ink-strong);
+}

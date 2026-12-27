@@ -1,0 +1,122 @@
+{
+ "_说明": "发布前速度 / 版面门禁，全系规范 APP/skills/joshlabs-dev/references/perf-gate.md。标准 = JOSHUA 2026-12-08 定的天花板；pages 里每页每档的数字 = 水位线，只降不升（node scripts/perf-gate.mjs --tighten 自动收）。任何数字调高都必须先在「放宽记录」写 JOSHUA 原话，否则门禁不过。存量超标 = 接入门禁时已超标准的页，只卡水位线，修好后删掉这个字段。",
+ "标准": {
+  "phone": {
+   "fcp": 1800,
+   "load": 3000
+  },
+  "desktop": {
+   "fcp": 1000,
+   "load": 1500
+  },
+  "首屏传输KB": {
+   "客户页": 500,
+   "工作台": 2000
+  }
+ },
+ "网络": {
+  "phone": {
+   "视口": {
+    "width": 390,
+    "height": 844
+   },
+   "手机": true,
+   "往返ms": 100,
+   "下行Mbps": 9,
+   "CPU减速": 4
+  },
+  "desktop": {
+   "视口": {
+    "width": 1280,
+    "height": 800
+   },
+   "手机": false,
+   "往返ms": 40,
+   "下行Mbps": 40,
+   "CPU减速": 1
+  }
+ },
+ "pages": [
+  {
+   "dist": "web",
+   "path": "/",
+   "名": "首页",
+   "类": "客户页",
+   "phone": {
+    "kb": 50,
+    "fcp": 800,
+    "load": 750
+   },
+   "desktop": {
+    "kb": 50,
+    "fcp": 500,
+    "load": 450
+   }
+  },
+  {
+   "dist": "web",
+   "path": "/radar/2026-11-23-ai-news-and-workflows-top5/",
+   "名": "雷达文章页",
+   "类": "客户页",
+   "phone": {
+    "kb": 50,
+    "fcp": 800,
+    "load": 750
+   },
+   "desktop": {
+    "kb": 50,
+    "fcp": 500,
+    "load": 450
+   }
+  },
+  {
+   "dist": "web",
+   "path": "/courses/",
+   "名": "课程页",
+   "类": "客户页",
+   "phone": {
+    "kb": 40,
+    "fcp": 750,
+    "load": 700
+   },
+   "desktop": {
+    "kb": 40,
+    "fcp": 500,
+    "load": 450
+   }
+  },
+  {
+   "dist": "web",
+   "path": "/interviews/",
+   "名": "访谈页",
+   "类": "客户页",
+   "phone": {
+    "kb": 40,
+    "fcp": 700,
+    "load": 700
+   },
+   "desktop": {
+    "kb": 40,
+    "fcp": 500,
+    "load": 450
+   }
+  },
+  {
+   "dist": "web",
+   "path": "/prompts/",
+   "名": "提示词页",
+   "类": "客户页",
+   "phone": {
+    "kb": 60,
+    "fcp": 750,
+    "load": 750
+   },
+   "desktop": {
+    "kb": 60,
+    "fcp": 500,
+    "load": 450
+   }
+  }
+ ],
+ "放宽记录": []
+}

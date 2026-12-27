@@ -1,0 +1,56 @@
+# OS & Editor
+.DS_Store
+*.swp
+
+# Externalized heavy caches & raw renders (symlinked to /Users/you/Desktop/APP/TEMP/AI资讯-TEMP)
+# 注意：软链条目不带尾部 "/"，确保 Git 同时忽略真实目录与符号链接
+.cache
+raw-renders
+05-AI资讯网站/dist
+05-AI资讯网站/preview
+05-AI资讯网站/node_modules
+05-AI资讯网站/.wrangler
+*.tmp
+*.log
+
+# Large binary media (keep final deliverables organized locally; avoid accidental multi-GB git bloat)
+*.mov
+*.mkv
+*.wav
+*.mp4
+
+# Python cache & local venv / voice assets
+__pycache__/
+*.pyc
+.venv-yt
+assets/voice-ref
+
+assets/music
+node_modules
+
+# 小莫聊AI 自动线：雷达搜索缓存、本机配置
+runs/*.search.json
+runs/*/bench/
+scripts/auto/config.local.json
+# 自动线 T4–T6：录屏帧、配音与成片中间件（大文件不进 git；报告类 json 进）
+runs/*/rec/*/
+runs/*/rec/_job.json
+runs/*/rec/_node.log
+runs/selftest-rec/
+runs/login-check/
+runs/probe/
+runs/*/voice/
+runs/*/build/
+runs/*/out/*.png
+runs/*/out/*.m4a
+
+# 自动线：重出前留的旧版成片备份、Windows 记录包
+runs/*/out-*/
+# T8 / T9：各片数据和周报在 Windows 常开机上产生（Mac 上的副本在 runs-win/perf/）；这里进 git 会让那台同步失败
+docs/perf/videos.json
+docs/perf/weekly/
+
+# 运行记录：配额计数，每轮跑都变，不进仓库
+runs/quota/
+# 运行记录：每次调 AI 的用量账（脚本、型号、秒数、估算 token），每轮跑都变，不进仓库
+runs/llm-usage/

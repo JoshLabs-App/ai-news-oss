@@ -1,0 +1,24 @@
+{
+  "name": "xiaomo-ai-lab-site",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "小莫聊AI（XIAOMO TALKS）· 零臃肿 Markdown 自动静态建站与 Google/AI 搜索 SEO 引擎",
+  "scripts": {
+    "sync:theme": "node scripts/sync-theme-tokens.mjs",
+    "sync:theme:check": "node scripts/sync-theme-tokens.mjs --check",
+    "map": "node scripts/gen-code-map.mjs",
+    "map:check": "node scripts/gen-code-map.mjs --check",
+    "check:colors": "node scripts/check-hardcoded-colors.mjs",
+    "check:sizes": "node scripts/check-file-sizes.mjs",
+    "clean:temp": "node scripts/clean-temp.mjs",
+    "build": "node scripts/sync-theme-tokens.mjs && node build.mjs && node scripts/clean-temp.mjs",
+    "preview": "node preview-server.mjs",
+    "publish": "npm run build && npm run check && node scripts/publish.mjs",
+    "test": "node scripts/smoke-test.mjs",
+    "check": "npm run sync:theme:check && npm run check:colors && npm run check:sizes && npm run map:check && npm test"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,11 @@
+# 外置软链与构建产物（统一软链至 ../../TEMP/AI资讯-TEMP/web-cache/，不带尾斜杠）
+dist
+preview
+node_modules
+.wrangler
+.cache
+coverage
+test-results
+.DS_Store
+*.log
+*.tmp

@@ -1,0 +1,24 @@
+{
+  "siteName": "Example AI News",
+  "shortName": "Example",
+  "tagline": "Example tagline",
+  "description": "Example site built from the open-source snapshot",
+  "author": "Example",
+  "siteUrl": "https://example.com",
+  "englishBadge": "AI NEWS",
+  "slugOverrides": {},
+  "episodes": {},
+  "youtube": {
+    "channelName": "Example",
+    "channelUrl": "https://example.com",
+    "subscribeUrl": "https://example.com",
+    "defaultBannerNote": ""
+  },
+  "categories": {
+    "news": {
+      "dir": "content-example",
+      "slugPrefix": "news",
+      "badge": "资讯"
+    }
+  }
+}

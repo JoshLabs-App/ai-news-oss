@@ -1,0 +1,123 @@
+/* ==========================================================================
+   05-responsive.css — Tablet & 390px Android Rules
+   ========================================================================== */
+
+@media (max-width: 980px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cards-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .cards-grid-2,
+  .prompt-shelf-grid,
+  .prompt-shelf-grid-3 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .article-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .article-sidebar {
+    display: none;
+  }
+
+  .mobile-toc {
+    display: block;
+  }
+}
+
+@media (max-width: 680px) {
+  .container {
+    padding: 0 14px;
+  }
+
+  .header-top {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 10px;
+    padding-bottom: 8px;
+  }
+
+  .brand-sub,
+  .yt-header-btn,
+  .search-kbd {
+    display: none;
+  }
+
+  .search-wrapper {
+    order: 3;
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+
+  .search-dropdown {
+    width: 100%;
+    left: 0;
+    right: 0;
+  }
+
+  .theme-toggle span.theme-label {
+    font-size: 0.8rem;
+  }
+
+  .hero-section {
+    padding: 22px 0 20px;
+  }
+
+  .hero-cta-row .btn-primary,
+  .hero-cta-row .btn-secondary {
+    width: 100%;
+  }
+
+  .yt-chapters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .yt-card-actions a {
+    width: 100%;
+  }
+
+  .prompt-card,
+  .prose h2,
+  .prose h3 {
+    scroll-margin-top: 166px;
+  }
+
+  /* Thumb-friendly full-width copy button on mobile (390px Android) */
+  .prompt-card-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 12px 14px;
+  }
+
+  .copy-prompt-btn {
+    width: 100%;
+    min-height: 46px;
+    font-size: 0.94rem;
+  }
+
+  .prompt-pre {
+    padding: 14px;
+    font-size: 0.88rem;
+    line-height: 1.68;
+  }
+
+  .prose {
+    font-size: 1rem;
+    line-height: 1.76;
+  }
+
+  .prose h2 {
+    font-size: 1.24rem;
+    margin-top: 28px;
+  }
+
+  .prose h3 {
+    font-size: 1.08rem;
+  }
+}
